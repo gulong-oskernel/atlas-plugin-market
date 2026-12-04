@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "name": "xpanel-plugin-market",
+  "description": "Community plugin catalog index for xpanel (inspired by DeepSeek Harness plugin index sources).",
+  "updatedAt": "2026-12-04T19:33:00+08:00",
+  "plugins": [
+    {
+      "id": "douyin-media",
+      "name": "抖音视频下载与转录",
+      "version": "0.1.0",
+      "category": "media",
+      "tags": ["douyin", "whisper", "video", "notes", "playwright"],
+      "description": "Playwright 下载抖音视频（支持 Cookie 过期自动截二维码发飞书扫码并回写）、本地 GPU Whisper 转写、关键帧截图、图文笔记入库与借鉴分析。",
+      "author": "gulong-oskernel",
+      "license": "MIT",
+      "repository": "https://github.com/gulong-oskernel/xpanel-plugin-douyin-media",
+      "manifestUrl": "https://raw.githubusercontent.com/gulong-oskernel/xpanel-plugin-douyin-media/main/plugin.json",
+      "platforms": ["win32"],
+      "minXpanel": "0.1.0"
+    }
+  ]
+}
